@@ -116,3 +116,17 @@ def test_streamlit_dashboard_clickable_kpi_navigation() -> None:
     assert not at.exception
     assert at.session_state["nav_page"] == "Discover Jobs"
     assert at.session_state["nav_filter"] == {"max_days": 7}
+
+
+def test_streamlit_dashboard_empty_db_no_keyerror(tmp_path: Path, monkeypatch) -> None:
+    from streamlit.testing.v1 import AppTest
+    import src.config as cfg
+    import src.storage.database as db_mod
+
+    empty_db = tmp_path / "empty.db"
+    monkeypatch.setattr(cfg, "DB_PATH", empty_db)
+    monkeypatch.setattr(db_mod, "DB_PATH", empty_db)
+
+    at = AppTest.from_file("app.py", default_timeout=15)
+    at.run()
+    assert not at.exception

@@ -215,6 +215,10 @@ def _render_dashboard_direct_apply(tracker: ApplicationTrackingAgent, jobs_df: p
         "& cover letter, inspect/prefill supported form fields, and review before you submit manually."
     )
 
+    if jobs_df.empty or "verification_status" not in jobs_df.columns:
+        st.info("No verified active jobs yet. Go to **Discover Jobs** to upload a PDF and run discovery.")
+        return
+
     active_df = jobs_df[jobs_df["verification_status"] == "verified_active"].copy()
     if active_df.empty:
         st.info("No verified active jobs yet. Run discovery from **Discover Jobs**.")

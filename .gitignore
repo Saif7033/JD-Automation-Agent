@@ -1,0 +1,21 @@
+# Virtual environments & secrets
+.venv/
+venv/
+.env
+*.pem
+*.key
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+
+# Personal input PDFs & local generated outputs / browser sessions
+Input/*.pdf
+output/*
+!output/.gitkeep

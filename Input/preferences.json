@@ -1,0 +1,51 @@
+{
+  "candidate": {
+    "name": "Saif Alam",
+    "graduation_date": "May 2027",
+    "current_degree": "B.Tech Artificial Intelligence and Data Science",
+    "college": "IES College of Technology, Bhopal",
+    "cgpa": 7.36
+  },
+  "target_locations": [
+    "Delhi NCR",
+    "Kolkata",
+    "Indore",
+    "Bhopal",
+    "Bangalore",
+    "Pune"
+  ],
+  "include_india_remote": true,
+  "target_employment_types": [
+    "Internship",
+    "Full-time fresher",
+    "Graduate trainee",
+    "Associate",
+    "Entry-level"
+  ],
+  "experience_filters": [
+    "0 years",
+    "0-1 years",
+    "0-2 years"
+  ],
+  "target_roles": [
+    "Data Analyst",
+    "Data Scientist",
+    "Machine Learning Engineer",
+    "AI Engineer",
+    "Generative AI Engineer",
+    "NLP Engineer",
+    "MLOps Engineer",
+    "Python Developer",
+    "AI Application Developer",
+    "Data Engineering Intern"
+  ],
+  "posted_within_days": [7, 15, 30],
+  "prioritize_newly_posted": true,
+  "scoring_weights": {
+    "technical_skill_match": 0.30,
+    "fresher_eligibility": 0.25,
+    "project_relevance": 0.20,
+    "role_relevance": 0.15,
+    "location_work_mode": 0.10
+  }
+}
